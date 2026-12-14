@@ -41,7 +41,7 @@ Power Menu provides a clean, minimal interface for accessing essential Windows p
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Power-Menu.git
+git clone https://github.com/RishabhMahatha7/Power-Menu.git
 cd Power-Menu
 ```
 
